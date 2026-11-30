@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = '.pio/build/cyd_ili/firmware.bin'
+elf = '.pio/build/cyd_ili/firmware.elf'
+
